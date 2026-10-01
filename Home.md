@@ -23,20 +23,20 @@ Welcome to the **Dark Gravity Autonomous Factory** professional enterprise wiki.
 
 | Section | Description |
 |:---|:---|
-| [📋 Business Context](architecture/business_context.md) | CA/CD vision, Hazitek 2026, ROI, KPIs |
-| [🏗️ Strategic Design](architecture/strategic_design.md) | C4 Context & Container diagrams, Bounded Contexts, Onion Architecture |
-| [⚙️ Tactical Design](architecture/tactical_design.md) | C4 Component diagrams, 5-crate mapping, DAG phases |
-| [🤖 Agent Specifications](architecture/agent_specifications.md) | Rustant, ZeroClaw, Auditor, FinOps, QAObserver, DocAgent |
-| [🔄 Experiment Lifecycle](architecture/runtime_sequences.md) | 6-phase Hatchet DAG, Spec-Kit SDD workflows |
-| [🔌 Infrastructure Adapters](architecture/infrastructure_adapters.md) | Kafka, R2R GraphRAG, OpenZiti, Vault, Sentry |
-| [✅ Verification Triad](security/verification_triad.md) | Logical, Architectural, Security gates |
-| [🚀 Production Operations](operations/production_operations.md) | FluxCD GitOps, K8s topology, LiteLLM, troubleshooting |
-| [📖 User Manual](operations/user_manual.md) | CLI usage, environment config, interactive directives |
-| [🔒 Security Architecture](security/security_architecture.md) | Zero Trust, Ed25519 NHI, gVisor sandbox isolation |
-| [🏛️ HITL Governance](security/hitl_governance.md) | 4-Vertex governance mesh, human oversight model |
-| [📜 Compliance & Audit](security/compliance_audit.md) | Hazitek 2026, EU AI Act, R&D telemetry packaging |
-| [📚 Glossary](GLOSSARY.md) | DDD ubiquitous language, acronyms, domain terms |
-| [📑 Master Index](index.md) | Complete file listing with categories |
+| [📋 Business Context](business_context) | CA/CD vision, Hazitek 2026, ROI, KPIs |
+| [🏗️ Strategic Design](strategic_design) | C4 Context & Container diagrams, Bounded Contexts, Onion Architecture |
+| [⚙️ Tactical Design](tactical_design) | C4 Component diagrams, 5-crate mapping, DAG phases |
+| [🤖 Agent Specifications](agent_specifications) | Rustant, ZeroClaw, Auditor, FinOps, QAObserver, DocAgent |
+| [🔄 Experiment Lifecycle](runtime_sequences) | 6-phase Hatchet DAG, Spec-Kit SDD workflows |
+| [🔌 Infrastructure Adapters](infrastructure_adapters) | Kafka, R2R GraphRAG, OpenZiti, Vault, Sentry |
+| [✅ Verification Triad](verification_triad) | Logical, Architectural, Security gates |
+| [🚀 Production Operations](production_operations) | FluxCD GitOps, K8s topology, LiteLLM, troubleshooting |
+| [📖 User Manual](user_manual) | CLI usage, environment config, interactive directives |
+| [🔒 Security Architecture](security_architecture) | Zero Trust, Ed25519 NHI, gVisor sandbox isolation |
+| [🏛️ HITL Governance](hitl_governance) | 4-Vertex governance mesh, human oversight model |
+| [📜 Compliance & Audit](compliance_audit) | Hazitek 2026, EU AI Act, R&D telemetry packaging |
+| [📚 Glossary](GLOSSARY) | DDD ubiquitous language, acronyms, domain terms |
+| [📑 Master Index](index) | Complete file listing with categories |
 
 ---
 
@@ -46,11 +46,11 @@ Each crate in the workspace has per-module OKF documentation pages:
 
 | Crate | Layer | Pages |
 |:---|:---|:---:|
-| [`factory-core`](modules/core/lib.md) | Domain | 5 |
-| [`factory-application`](modules/application/lib.md) | Application | 20+ |
-| [`factory-infrastructure`](modules/infrastructure/lib.md) | Infrastructure | 15+ |
-| [`factory-mcp-server`](modules/mcp_server/lib.md) | Interface (MCP) | 20+ |
-| [`factory-cli`](modules/cli/main.md) | CLI | 3 |
+| [`factory-core`](core_lib) | Domain | 5 |
+| [`factory-application`](application_lib) | Application | 20+ |
+| [`factory-infrastructure`](infrastructure_lib) | Infrastructure | 15+ |
+| [`factory-mcp-server`](mcp_server_lib) | Interface (MCP) | 20+ |
+| [`factory-cli`](cli_main) | CLI | 3 |
 
 ---
 

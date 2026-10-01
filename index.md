@@ -19,7 +19,7 @@ last_verified_commit: "fbdc5848"
 
 ## Navigation & Entry Points
 
-- [Home](Home.md) · [Glossary](GLOSSARY.md) · [Sidebar](_Sidebar.md)
+- [Home](Home) · [Glossary](GLOSSARY) · [Sidebar](_Sidebar)
 
 ---
 
@@ -27,13 +27,13 @@ last_verified_commit: "fbdc5848"
 
 | Viewpoint | Document | Description |
 |:---|:---|:---|
-| **ContextView** | [Business Context](architecture/business_context.md) | Problem statement, ROI, KPIs, autonomous paradigm |
-| **ContextView** | [Strategic Design](architecture/strategic_design.md) | C4 Level 1-2, Onion Architecture, Bounded Contexts |
-| **ComponentView** | [Tactical Design](architecture/tactical_design.md) | C4 Level 3, Hatchet DAG mapping, tool registry |
-| **ComponentView** | [Agent Specifications](architecture/agent_specifications.md) | Specification of all 6 agents, shared trait, tool matrix |
-| **SequenceView** | [Runtime Sequences](architecture/runtime_sequences.md) | 6-Phase Hatchet DAG execution, agent thought streaming |
-| **ComponentView** | [Infrastructure Adapters](architecture/infrastructure_adapters.md) | Kafka, R2R GraphRAG, OpenZiti, Vault, Sentry, S3, Semantica |
-| **ComponentView** | [Mission Data Model](architecture/mission_data_model.md) | Event schemas, protobufs, JSON data contracts |
+| **ContextView** | [Business Context](business_context) | Problem statement, ROI, KPIs, autonomous paradigm |
+| **ContextView** | [Strategic Design](strategic_design) | C4 Level 1-2, Onion Architecture, Bounded Contexts |
+| **ComponentView** | [Tactical Design](tactical_design) | C4 Level 3, Hatchet DAG mapping, tool registry |
+| **ComponentView** | [Agent Specifications](agent_specifications) | Specification of all 6 agents, shared trait, tool matrix |
+| **SequenceView** | [Runtime Sequences](runtime_sequences) | 6-Phase Hatchet DAG execution, agent thought streaming |
+| **ComponentView** | [Infrastructure Adapters](infrastructure_adapters) | Kafka, R2R GraphRAG, OpenZiti, Vault, Sentry, S3, Semantica |
+| **ComponentView** | [Mission Data Model](mission_data_model) | Event schemas, protobufs, JSON data contracts |
 
 ---
 
@@ -41,10 +41,10 @@ last_verified_commit: "fbdc5848"
 
 | Topic | Document | Description |
 |:---|:---|:---|
-| **SecurityView** | [Security Architecture](security/security_architecture.md) | Zero Trust, NHI Ed25519, gVisor isolation, STRIDE threat model |
-| **Policy** | [HITL Governance](security/hitl_governance.md) | 4-Vertex Human-in-the-Loop governance mesh & enforcement |
-| **Policy** | [Verification Triad](security/verification_triad.md) | Logical, Architectural, and Security quality gates |
-| **Report** | [Compliance & Audit](security/compliance_audit.md) | Hazitek 2026, EU AI Act conformity assessment |
+| **SecurityView** | [Security Architecture](security_architecture) | Zero Trust, NHI Ed25519, gVisor isolation, STRIDE threat model |
+| **Policy** | [HITL Governance](hitl_governance) | 4-Vertex Human-in-the-Loop governance mesh & enforcement |
+| **Policy** | [Verification Triad](verification_triad) | Logical, Architectural, and Security quality gates |
+| **Report** | [Compliance & Audit](compliance_audit) | Hazitek 2026, EU AI Act conformity assessment |
 
 ---
 
@@ -52,9 +52,9 @@ last_verified_commit: "fbdc5848"
 
 | Topic | Document | Description |
 |:---|:---|:---|
-| **Procedure** | [User Manual](operations/user_manual.md) | Step-by-step guides for mission creation, PR directives, CLI |
-| **DeploymentView** | [Production Operations](operations/production_operations.md) | FluxCD GitOps, K8s namespace topology, LiteLLM proxy, runbook |
-| **Report** | [Experiment Logs](operations/experiment_logs.md) | Telemetry schema, Kafka event topics, Prometheus metrics |
+| **Procedure** | [User Manual](user_manual) | Step-by-step guides for mission creation, PR directives, CLI |
+| **DeploymentView** | [Production Operations](production_operations) | FluxCD GitOps, K8s namespace topology, LiteLLM proxy, runbook |
+| **Report** | [Experiment Logs](experiment_logs) | Telemetry schema, Kafka event topics, Prometheus metrics |
 
 ---
 
@@ -62,104 +62,104 @@ last_verified_commit: "fbdc5848"
 
 | Topic | Document | Description |
 |:---|:---|:---|
-| **QualityView** | [Test Plan & Report](quality/test_plan_report.md) | Test pyramid, 18 integration suites, Criterion benchmarks |
+| **QualityView** | [Test Plan & Report](test_plan_report) | Test pyramid, 18 integration suites, Criterion benchmarks |
 
 ---
 
 ## 5. Module Architecture & Codebase Mirror (ISO 42010 ComponentView)
 
 ### factory-core (Domain Layer)
-- [lib.md](modules/core/lib.md) — Core domain entities, mission & task models
-- [config.md](modules/core/config.md) — Model configuration & LiteLLM resolution
-- [error.md](modules/core/error.md) — `FactoryError` enum variants
-- [executor.md](modules/core/executor.md) — `CodeSurgeryExecutor` trait
-- [security.md](modules/core/security.md) — Security primitives & sandbox constraints
-- [security_nhi.md](modules/core/security_nhi.md) — Ed25519 Non-Human Identity credentials
+- [lib.md](core_lib) — Core domain entities, mission & task models
+- [config.md](core_config) — Model configuration & LiteLLM resolution
+- [error.md](core_error) — `FactoryError` enum variants
+- [executor.md](core_executor) — `CodeSurgeryExecutor` trait
+- [security.md](core_security) — Security primitives & sandbox constraints
+- [security_nhi.md](core_security_nhi) — Ed25519 Non-Human Identity credentials
 
 ### factory-application (Application Layer)
-- [lib.md](modules/application/lib.md) — Application crate overview & `Agent` trait
-- [gitlab_verifier.md](modules/application/gitlab_verifier.md) — GitLab connectivity & token verifier
-- [poller_service.md](modules/application/poller_service.md) — Outbound GitHub/GitLab poller daemon
-- [telemetry_export.md](modules/application/telemetry_export.md) — Metrics & telemetry exporter
+- [lib.md](application_lib) — Application crate overview & `Agent` trait
+- [gitlab_verifier.md](application_gitlab_verifier) — GitLab connectivity & token verifier
+- [poller_service.md](application_poller_service) — Outbound GitHub/GitLab poller daemon
+- [telemetry_export.md](application_telemetry_export) — Metrics & telemetry exporter
 - **Agents** (`modules/application/agents/`):
-  - [mod.md](modules/application/agents/mod.md) — Agent dispatch registry
-  - [rustant.md](modules/application/agents/rustant.md) — Product Owner & Planner agent
-  - [zeroclaw.md](modules/application/agents/zeroclaw.md) — Developer & Code Surgery agent
-  - [auditor.md](modules/application/agents/auditor.md) — Security Auditor agent
-  - [finops.md](modules/application/agents/finops.md) — Budget & Token Cost agent
-  - [qa_observer.md](modules/application/agents/qa_observer.md) — Quality Gate & Coverage agent
-  - [doc_agent.md](modules/application/agents/doc_agent.md) — Documentation & OSR agent
+  - [mod.md](application_agents_mod) — Agent dispatch registry
+  - [rustant.md](application_agents_rustant) — Product Owner & Planner agent
+  - [zeroclaw.md](application_agents_zeroclaw) — Developer & Code Surgery agent
+  - [auditor.md](application_agents_auditor) — Security Auditor agent
+  - [finops.md](application_agents_finops) — Budget & Token Cost agent
+  - [qa_observer.md](application_agents_qa_observer) — Quality Gate & Coverage agent
+  - [doc_agent.md](application_agents_doc_agent) — Documentation & OSR agent
 - **Workflows** (`modules/application/workflows/`):
-  - [mod.md](modules/application/workflows/mod.md) — Workflow registry
-  - [autonomous_mission.md](modules/application/workflows/autonomous_mission.md) — 6-Phase Hatchet DAG
-  - [circuit_breaker.md](modules/application/workflows/circuit_breaker.md) — Aethelgard loop breaker
-  - [comment_control.md](modules/application/workflows/comment_control.md) — PR/MR directive handler
-  - [deep_research.md](modules/application/workflows/deep_research.md) — Multi-step research DAG
-  - [develop_task.md](modules/application/workflows/develop_task.md) — ZeroClaw TDD execution
-  - [pipeline_remediation.md](modules/application/workflows/pipeline_remediation.md) — CI failure healer
+  - [mod.md](application_workflows_mod) — Workflow registry
+  - [autonomous_mission.md](application_workflows_autonomous_mission) — 6-Phase Hatchet DAG
+  - [circuit_breaker.md](application_workflows_circuit_breaker) — Aethelgard loop breaker
+  - [comment_control.md](application_workflows_comment_control) — PR/MR directive handler
+  - [deep_research.md](application_workflows_deep_research) — Multi-step research DAG
+  - [develop_task.md](application_workflows_develop_task) — ZeroClaw TDD execution
+  - [pipeline_remediation.md](application_workflows_pipeline_remediation) — CI failure healer
 - **Bridge** (`modules/application/bridge/`):
-  - [mod.md](modules/application/bridge/mod.md) — Bridge abstractions
-  - [adk_driver.md](modules/application/bridge/adk_driver.md) — Agent Development Kit bridge
-  - [kafka_bridge.md](modules/application/bridge/kafka_bridge.md) — Kafka bidirectional bridge
-  - [semantica_bridge.md](modules/application/bridge/semantica_bridge.md) — Semantica decision recorder
-  - [state.md](modules/application/bridge/state.md) — Checkpoint state tracking
+  - [mod.md](application_bridge_mod) — Bridge abstractions
+  - [adk_driver.md](application_bridge_adk_driver) — Agent Development Kit bridge
+  - [kafka_bridge.md](application_bridge_kafka_bridge) — Kafka bidirectional bridge
+  - [semantica_bridge.md](application_bridge_semantica_bridge) — Semantica decision recorder
+  - [state.md](application_bridge_state) — Checkpoint state tracking
 - **Utils** (`modules/application/utils/`):
-  - [mod.md](modules/application/utils/mod.md) — Application utilities
-  - [osr.md](modules/application/utils/osr.md) — Out-of-Sync Rate calculator
+  - [mod.md](application_utils_mod) — Application utilities
+  - [osr.md](application_utils_osr) — Out-of-Sync Rate calculator
 
 ### factory-infrastructure (Infrastructure Layer)
-- [lib.md](modules/infrastructure/lib.md) — Adapter registry & traits
-- [github.md](modules/infrastructure/github.md) — GitHub REST API adapter
-- [gitlab.md](modules/infrastructure/gitlab.md) — GitLab API adapter
-- [jira.md](modules/infrastructure/jira.md) — Atlassian Jira Cloud adapter
-- [kafka.md](modules/infrastructure/kafka.md) — KRaft Kafka producer/consumer
-- [ziti.md](modules/infrastructure/ziti.md) — OpenZiti zero-trust overlay
-- [vault.md](modules/infrastructure/vault.md) — HashiCorp Vault secrets adapter
-- [r2r.md](modules/infrastructure/r2r.md) — R2R GraphRAG vector client
-- [semantica.md](modules/infrastructure/semantica.md) — Semantica decision & conflict client
-- [aethalgard.md](modules/infrastructure/aethalgard.md) — Circuit breaker adapter
-- [mcp_client.md](modules/infrastructure/mcp_client.md) — Model Context Protocol client
-- [pipeline_classifier.md](modules/infrastructure/pipeline_classifier.md) — CI/CD error taxonomy
-- [s3.md](modules/infrastructure/s3.md) — MinIO / S3 artifact storage
-- [sentry.md](modules/infrastructure/sentry.md) — Error tracking & diagnostics
-- [security_validator.md](modules/infrastructure/security_validator.md) — Ed25519 signature validator
-- [cursor_store.md](modules/infrastructure/cursor_store.md) — Event cursor store (In-memory & Postgres)
-- [git_poller.md](modules/infrastructure/git_poller.md) — Change detection daemon
+- [lib.md](infrastructure_lib) — Adapter registry & traits
+- [github.md](infrastructure_github) — GitHub REST API adapter
+- [gitlab.md](infrastructure_gitlab) — GitLab API adapter
+- [jira.md](infrastructure_jira) — Atlassian Jira Cloud adapter
+- [kafka.md](infrastructure_kafka) — KRaft Kafka producer/consumer
+- [ziti.md](infrastructure_ziti) — OpenZiti zero-trust overlay
+- [vault.md](infrastructure_vault) — HashiCorp Vault secrets adapter
+- [r2r.md](infrastructure_r2r) — R2R GraphRAG vector client
+- [semantica.md](infrastructure_semantica) — Semantica decision & conflict client
+- [aethalgard.md](infrastructure_aethalgard) — Circuit breaker adapter
+- [mcp_client.md](infrastructure_mcp_client) — Model Context Protocol client
+- [pipeline_classifier.md](infrastructure_pipeline_classifier) — CI/CD error taxonomy
+- [s3.md](infrastructure_s3) — MinIO / S3 artifact storage
+- [sentry.md](infrastructure_sentry) — Error tracking & diagnostics
+- [security_validator.md](infrastructure_security_validator) — Ed25519 signature validator
+- [cursor_store.md](infrastructure_cursor_store) — Event cursor store (In-memory & Postgres)
+- [git_poller.md](infrastructure_git_poller) — Change detection daemon
 
 ### factory-mcp-server (Interface Layer)
-- [lib.md](modules/mcp_server/lib.md) — Axum MCP server core
-- [main.md](modules/mcp_server/main.md) — Server entry point & CLI flags
-- [protocol.md](modules/mcp_server/protocol.md) — JSON-RPC 2.0 framing & SSE
-- [sandbox.md](modules/mcp_server/sandbox.md) — gVisor K8s Job sandbox lifecycle
-- [scratch.md](modules/mcp_server/scratch.md) — Scratchpad filesystem manager
-- [feedback_route.md](modules/mcp_server/feedback_route.md) — External webhook ingress
-- [github_webhook.md](modules/mcp_server/github_webhook.md) — HMAC-SHA256 GitHub event listener
+- [lib.md](mcp_server_lib) — Axum MCP server core
+- [main.md](mcp_server_main) — Server entry point & CLI flags
+- [protocol.md](mcp_server_protocol) — JSON-RPC 2.0 framing & SSE
+- [sandbox.md](mcp_server_sandbox) — gVisor K8s Job sandbox lifecycle
+- [scratch.md](mcp_server_scratch) — Scratchpad filesystem manager
+- [feedback_route.md](mcp_server_feedback_route) — External webhook ingress
+- [github_webhook.md](mcp_server_github_webhook) — HMAC-SHA256 GitHub event listener
 - **Skills** (`modules/mcp_server/skills/`):
-  - [mod.md](modules/mcp_server/skills/mod.md) — Skill registry
-  - [context.md](modules/mcp_server/skills/context.md) — Spec-Kit execution context
-  - [spec_kit_tool.md](modules/mcp_server/skills/spec_kit_tool.md) — SDD Spec-Kit bridge
+  - [mod.md](mcp_server_skills_mod) — Skill registry
+  - [context.md](mcp_server_skills_context) — Spec-Kit execution context
+  - [spec_kit_tool.md](mcp_server_skills_spec_kit_tool) — SDD Spec-Kit bridge
 - **Tools** (`modules/mcp_server/tools/`):
-  - [mod.md](modules/mcp_server/tools/mod.md) — Tool registry (17 tools)
-  - [bridge.md](modules/mcp_server/tools/bridge.md) — Bridge communication tool
-  - [deep_research_tool.md](modules/mcp_server/tools/deep_research_tool.md) — Deep research tool
-  - [execute_code.md](modules/mcp_server/tools/execute_code.md) — Code surgery tool
-  - [get_factory_status.md](modules/mcp_server/tools/get_factory_status.md) — Factory status tool
-  - [index_code.md](modules/mcp_server/tools/index_code.md) — Code indexing tool
-  - [inspect_kafka_topic.md](modules/mcp_server/tools/inspect_kafka_topic.md) — Kafka inspector tool
-  - [launch_sandbox_pod.md](modules/mcp_server/tools/launch_sandbox_pod.md) — Sandbox launcher tool
-  - [list_minio_buckets.md](modules/mcp_server/tools/list_minio_buckets.md) — Bucket discovery tool
-  - [list_minio_objects.md](modules/mcp_server/tools/list_minio_objects.md) — Object listing tool
-  - [plan_mission.md](modules/mcp_server/tools/plan_mission.md) — Mission planner tool
-  - [retrieve_context.md](modules/mcp_server/tools/retrieve_context.md) — R2R context retrieval tool
-  - [run_tests.md](modules/mcp_server/tools/run_tests.md) — Test runner tool
-  - [search_jira.md](modules/mcp_server/tools/search_jira.md) — Jira query tool
-  - [security_review.md](modules/mcp_server/tools/security_review.md) — SAST security gate tool
-  - [spec_kit_tasks_to_issues.md](modules/mcp_server/tools/spec_kit_tasks_to_issues.md) — Task-to-issue tool
-  - [spec_kit_tool.md](modules/mcp_server/tools/spec_kit_tool.md) — Spec Kit CLI tool
-  - [update_mission_status.md](modules/mcp_server/tools/update_mission_status.md) — Mission status updater
+  - [mod.md](mcp_server_tools_mod) — Tool registry (17 tools)
+  - [bridge.md](mcp_server_tools_bridge) — Bridge communication tool
+  - [deep_research_tool.md](mcp_server_tools_deep_research_tool) — Deep research tool
+  - [execute_code.md](mcp_server_tools_execute_code) — Code surgery tool
+  - [get_factory_status.md](mcp_server_tools_get_factory_status) — Factory status tool
+  - [index_code.md](mcp_server_tools_index_code) — Code indexing tool
+  - [inspect_kafka_topic.md](mcp_server_tools_inspect_kafka_topic) — Kafka inspector tool
+  - [launch_sandbox_pod.md](mcp_server_tools_launch_sandbox_pod) — Sandbox launcher tool
+  - [list_minio_buckets.md](mcp_server_tools_list_minio_buckets) — Bucket discovery tool
+  - [list_minio_objects.md](mcp_server_tools_list_minio_objects) — Object listing tool
+  - [plan_mission.md](mcp_server_tools_plan_mission) — Mission planner tool
+  - [retrieve_context.md](mcp_server_tools_retrieve_context) — R2R context retrieval tool
+  - [run_tests.md](mcp_server_tools_run_tests) — Test runner tool
+  - [search_jira.md](mcp_server_tools_search_jira) — Jira query tool
+  - [security_review.md](mcp_server_tools_security_review) — SAST security gate tool
+  - [spec_kit_tasks_to_issues.md](mcp_server_tools_spec_kit_tasks_to_issues) — Task-to-issue tool
+  - [spec_kit_tool.md](mcp_server_tools_spec_kit_tool) — Spec Kit CLI tool
+  - [update_mission_status.md](mcp_server_tools_update_mission_status) — Mission status updater
 
 ### factory-cli (Interface Layer)
-- [main.md](modules/cli/main.md) — CLI entry point & subcommands (`worker`, `poller`, `gitlab-verify`, `verify-osr`)
-- [trigger_mission.md](modules/cli/trigger_mission.md) — Manual mission trigger binary
-- [run_functional_suite.md](modules/cli/run_functional_suite.md) — Functional E2E test runner binary
-- [trigger_deep_search.md](modules/cli/trigger_deep_search.md) — Deep research trigger binary
+- [main.md](cli_main) — CLI entry point & subcommands (`worker`, `poller`, `gitlab-verify`, `verify-osr`)
+- [trigger_mission.md](cli_trigger_mission) — Manual mission trigger binary
+- [run_functional_suite.md](cli_run_functional_suite) — Functional E2E test runner binary
+- [trigger_deep_search.md](cli_trigger_deep_search) — Deep research trigger binary
