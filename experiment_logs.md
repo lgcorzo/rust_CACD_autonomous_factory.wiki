@@ -48,4 +48,10 @@ last_verified_commit: "fbdc5848"
 
 ---
 
+## Published Engineering Lab Notebooks
+
+- [EXP-2026-006: Interrupted Mission Recovery & Side-Effect Idempotency](lab_notebook_exp_2026_006)
+
+---
+
 > *Related: [Experiment Lifecycle](runtime_sequences) · [Compliance & Audit](compliance_audit)*
