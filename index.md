@@ -19,7 +19,7 @@ last_verified_commit: "fbdc5848"
 
 ## Navigation & Entry Points
 
-- [Home](Home) · [Glossary](GLOSSARY) · [Sidebar](_Sidebar)
+- [Home](Home) · [Glossary](GLOSSARY) · [Sidebar](_Sidebar) · [🎬 Screencast Demonstration Walkthrough](../docs/screencast_walkthrough.md)
 
 ---
 
