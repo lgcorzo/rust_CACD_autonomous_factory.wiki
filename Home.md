@@ -35,7 +35,7 @@ Welcome to the **Dark Gravity Autonomous Factory** professional enterprise wiki.
 | [📖 User Manual](user_manual) | CLI usage, environment config, interactive directives |
 | [🔒 Security Architecture](security_architecture) | Zero Trust, Ed25519 NHI, gVisor sandbox isolation |
 | [🏛️ HITL Governance](hitl_governance) | 4-Vertex governance mesh, human oversight model |
-| [📜 Compliance & Audit](compliance_audit) | Hazitek 2026, EU AI Act, R&D telemetry packaging |
+| [📜 Auditability & Traceability Roadmap](compliance_audit) | Audit trail packaging & long-term regulatory target (EU AI Act / Hazitek) |
 | [📚 Glossary](GLOSSARY) | DDD ubiquitous language, acronyms, domain terms |
 | [📑 Master Index](index) | Complete file listing with categories |
 

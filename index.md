@@ -45,7 +45,7 @@ last_verified_commit: "fbdc5848"
 | **SecurityView** | [Security Architecture](security_architecture) | Zero Trust, NHI Ed25519, gVisor isolation, STRIDE threat model |
 | **Policy** | [HITL Governance](hitl_governance) | 4-Vertex Human-in-the-Loop governance mesh & enforcement |
 | **Policy** | [Verification Triad](verification_triad) | Logical, Architectural, and Security quality gates |
-| **Report** | [Compliance & Audit](compliance_audit) | Hazitek 2026, EU AI Act conformity assessment |
+| **Report** | [Auditability & Traceability Roadmap](compliance_audit) | Audit trail packaging & long-term regulatory objective (no certification claimed) |
 
 ---
 
