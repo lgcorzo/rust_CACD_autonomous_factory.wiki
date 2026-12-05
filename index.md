@@ -32,7 +32,7 @@ last_verified_commit: "fbdc5848"
 | **ContextView** | [Strategic Design](strategic_design) | C4 Level 1-2, Onion Architecture, Bounded Contexts |
 | **ComponentView** | [Tactical Design](tactical_design) | C4 Level 3, Hatchet DAG mapping, tool registry |
 | **ComponentView** | [Agent Specifications](agent_specifications) | Specification of all 6 agents, shared trait, tool matrix |
-| **SequenceView** | [Runtime Sequences](runtime_sequences) | 6-Phase Hatchet DAG execution, agent thought streaming |
+| **SequenceView** | [Runtime Sequences](runtime_sequences) | 5 durable Hatchet steps after Kafka ingestion (6 stages end to end) execution, agent thought streaming |
 | **ComponentView** | [Infrastructure Adapters](infrastructure_adapters) | Kafka, R2R GraphRAG, OpenZiti, Vault, Sentry, S3, Semantica |
 | **ComponentView** | [Mission Data Model](mission_data_model) | Event schemas, protobufs, JSON data contracts |
 
@@ -96,7 +96,7 @@ last_verified_commit: "fbdc5848"
   - [doc_agent.md](application_agents_doc_agent) — Documentation & OSR agent
 - **Workflows** (`modules/application/workflows/`):
   - [mod.md](application_workflows_mod) — Workflow registry
-  - [autonomous_mission.md](application_workflows_autonomous_mission) — 6-Phase Hatchet DAG
+  - [autonomous_mission.md](application_workflows_autonomous_mission) — 5 durable Hatchet steps after Kafka ingestion (6 stages end to end)
   - [circuit_breaker.md](application_workflows_circuit_breaker) — Aethelgard loop breaker
   - [comment_control.md](application_workflows_comment_control) — PR/MR directive handler
   - [deep_research.md](application_workflows_deep_research) — Multi-step research DAG

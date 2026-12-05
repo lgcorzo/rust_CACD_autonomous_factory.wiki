@@ -28,7 +28,7 @@ Welcome to the **Dark Gravity Autonomous Factory** professional enterprise wiki.
 | [🏗️ Strategic Design](strategic_design) | C4 Context & Container diagrams, Bounded Contexts, Onion Architecture |
 | [⚙️ Tactical Design](tactical_design) | C4 Component diagrams, 5-crate mapping, DAG phases |
 | [🤖 Agent Specifications](agent_specifications) | Rustant, ZeroClaw, Auditor, FinOps, QAObserver, DocAgent |
-| [🔄 Experiment Lifecycle](runtime_sequences) | 6-phase Hatchet DAG, Spec-Kit SDD workflows |
+| [🔄 Experiment Lifecycle](runtime_sequences) | 5 durable Hatchet steps after Kafka ingestion (6 stages end to end), Spec-Kit SDD workflows |
 | [🔌 Infrastructure Adapters](infrastructure_adapters) | Kafka, R2R GraphRAG, OpenZiti, Vault, Sentry |
 | [✅ Verification Triad](verification_triad) | Logical, Architectural, Security gates |
 | [🚀 Production Operations](production_operations) | FluxCD GitOps, K8s topology, LiteLLM, troubleshooting |
@@ -85,7 +85,7 @@ C4Context
     Rel(factory, github, "Polls issues/PRs, pushes code")
     Rel(factory, gitlab, "Polls MRs, pushes fixes")
     Rel(factory, jira, "Searches issues, syncs tasks")
-    Rel(factory, hatchet, "Dispatches 6-phase DAGs")
+    Rel(factory, hatchet, "Dispatches 5 durable Hatchet steps after Kafka ingestion (6 stages end to end)s")
     Rel(factory, kafka, "Publishes/consumes mission events")
     Rel(factory, litellm, "Routes LLM inference requests")
     Rel(factory, ziti, "Secure agent-to-service tunnels")
